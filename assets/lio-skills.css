@@ -1,0 +1,75 @@
+/* Lio Skills design layer — additive overrides; preserves the existing Lio identity. */
+:root{
+  --lio-ease:cubic-bezier(.2,.72,.16,1);
+  --lio-hairline:rgba(245,244,240,.14);
+}
+html{scroll-behavior:smooth}
+body{font-feature-settings:"ss01" on,"cv11" on}
+.site-header{backdrop-filter:saturate(125%) blur(16px);background:rgba(8,8,8,.92);border-bottom-color:rgba(245,244,240,.12)}
+.wordmark{letter-spacing:-.055em;font-weight:650}
+.nav-desktop a{transition:color .22s var(--lio-ease),opacity .22s var(--lio-ease)}
+.nav-desktop a:hover{color:var(--paper);opacity:1}
+.nav-action{border:1px solid rgba(245,244,240,.32);padding:.55rem .9rem!important;border-radius:999px}
+.nav-action:hover{border-color:var(--hot);background:var(--hot);color:var(--ink)!important}
+.hero{position:relative;isolation:isolate;min-height:min(850px,calc(100svh - var(--header-h)));display:flex;flex-direction:column;justify-content:space-between;padding-block:clamp(3rem,7vw,6.5rem) clamp(3.5rem,7vw,6rem)}
+.hero-top{display:grid;grid-template-columns:minmax(0,1fr);align-items:end;gap:clamp(1.5rem,4vw,4rem)}
+.hero-title{font-size:clamp(4.1rem,11.4vw,10.8rem);line-height:.86;letter-spacing:-.092em;font-weight:570;max-width:9ch;position:relative;z-index:2}
+.hero-title .line{white-space:normal}
+.hero-art{width:clamp(7rem,19vw,16rem);margin:clamp(2rem,4vw,3.5rem) 0 0 auto;position:relative;z-index:1}
+.joint-hero{overflow:visible;filter:drop-shadow(0 28px 54px rgba(0,0,0,.22))}
+.hero-foot{margin-top:clamp(3.5rem,8vw,7rem);align-items:end}
+.hero-support{font-size:clamp(1.4rem,2.4vw,2.35rem);max-width:15ch;letter-spacing:-.055em;line-height:1.08;font-weight:520}
+.hero-desc{max-width:38ch;font-size:clamp(1rem,1.15vw,1.18rem);line-height:1.65}
+.hero-aside .actions{gap:.75rem;flex-wrap:wrap}
+.btn{transition:transform .25s var(--lio-ease),background-color .25s var(--lio-ease),color .25s var(--lio-ease),border-color .25s var(--lio-ease)}
+.btn:hover{transform:translateY(-2px)}
+.section{position:relative}
+.section-head{align-items:end}
+.t-h2{letter-spacing:-.065em;text-wrap:balance}
+.t-h3{letter-spacing:-.04em}
+.intro-title{font-size:clamp(2.7rem,6.8vw,6.6rem);line-height:.98;letter-spacing:-.08em;max-width:13ch}
+.intro-body{margin-top:clamp(3rem,7vw,6rem)}
+.facts-row{padding-block:1rem}
+.meaning-title{max-width:15ch;font-size:clamp(2.6rem,6vw,5.8rem);line-height:1;letter-spacing:-.075em}
+.meaning-grid{margin-top:clamp(3rem,8vw,7rem)}
+.meaning-letter{font-size:clamp(7rem,17vw,14rem);letter-spacing:-.105em;line-height:.72}
+.rule-grid li{transition:padding .3s var(--lio-ease),border-color .3s var(--lio-ease)}
+.rule-grid li:hover{border-color:var(--hot);padding-left:.6rem}
+.rule-title{letter-spacing:-.045em}
+.film-frame{border:1px solid rgba(245,244,240,.18);border-radius:2px;box-shadow:0 32px 90px rgba(0,0,0,.2)}
+.film-video{transition:filter .5s var(--lio-ease)}
+.film-frame:hover .film-video{filter:contrast(1.035)}
+.steps li{transition:border-color .25s var(--lio-ease)}
+.steps li:hover{border-color:var(--hot)}
+.step-no{color:var(--hot)}
+.cta{overflow:hidden}
+.cta-grid{align-items:end}
+.cta-mark{width:clamp(4rem,9vw,8rem);height:auto;opacity:.9}
+.site-footer{border-top:1px solid rgba(245,244,240,.18)}
+.footer-wordmark{letter-spacing:-.055em}
+.footer-group a{transition:color .2s var(--lio-ease),transform .2s var(--lio-ease)}
+.footer-group a:hover{color:var(--hot);transform:translateX(3px)}
+.text-link{text-decoration-thickness:1px;text-underline-offset:.28em}
+.text-link:hover{color:var(--hot-ink)}
+:where(a,button,summary,input,textarea,select):focus-visible{outline:2px solid var(--hot);outline-offset:4px}
+@media(min-width:56.25em){
+ .hero-top{grid-template-columns:minmax(0,8fr) minmax(13rem,4fr);gap:2rem}
+ .hero-art{width:min(100%,29rem);margin:0 0 .4rem auto}
+ .hero-title{font-size:clamp(6rem,10.1vw,10.8rem)}
+ .hero-foot{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}
+ .hero-support{max-width:13ch}
+}
+@media(max-width:40em){
+ .hero{min-height:auto;padding-block:3.5rem 4rem}
+ .hero-title{font-size:clamp(3.65rem,15.2vw,6rem);max-width:8ch}
+ .hero-art{width:clamp(6.5rem,30vw,9rem);margin-top:2rem}
+ .hero-foot{margin-top:3rem}
+ .hero-support{max-width:16ch}
+ .intro-title{font-size:clamp(2.6rem,11vw,4.2rem)}
+ .meaning-title{font-size:clamp(2.55rem,10vw,4rem)}
+ .nav-action{border-radius:0}
+}
+@media(prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto}
+ *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
+}
