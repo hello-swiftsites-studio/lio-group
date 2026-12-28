@@ -30,10 +30,44 @@ jobs:
         with:
           enablement: true
 
+      - name: Prepare project-site paths
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import re, shutil
+
+          source = Path(".")
+          output = Path("_site")
+          output.mkdir(exist_ok=True)
+          excluded = {".git", ".github", "_site"}
+          for item in source.iterdir():
+              if item.name in excluded:
+                  continue
+              target = output / item.name
+              if item.is_dir():
+                  shutil.copytree(item, target, dirs_exist_ok=True)
+              else:
+                  shutil.copy2(item, target)
+
+          html_attrs = re.compile(r'((?:href|src|poster|action)\\s*=\\s*["\'])/(?!/)([^"\']*)', re.I)
+          css_urls = re.compile(r'url\\((\\s*["\']?)/(?!/)([^)"\']*)', re.I)
+          for file in output.rglob("*"):
+              if not file.is_file() or file.suffix.lower() not in {".html", ".css", ".js", ".webmanifest"}:
+                  continue
+              try:
+                  data = file.read_text(encoding="utf-8")
+              except UnicodeDecodeError:
+                  continue
+              data = html_attrs.sub(lambda m: m.group(1) + "/lio-group/" + m.group(2), data)
+              data = css_urls.sub(lambda m: "url(" + m.group(1) + "/lio-group/" + m.group(2), data)
+              file.write_text(data, encoding="utf-8")
+          PY
+
       - name: Upload static website
         uses: actions/upload-pages-artifact@v3
         with:
-          path: .
+          path: _site
 
       - name: Publish website
         id: deployment
