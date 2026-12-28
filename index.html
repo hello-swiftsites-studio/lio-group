@@ -25,6 +25,7 @@
 <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preload" href="/assets/fonts/geist-variable.2ffebe993e.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/media/lio-sunset.webp" as="image" type="image/webp" fetchpriority="high">
 <link rel="stylesheet" href="/assets/site.4f7c2e1a03.css">
 <link rel="stylesheet" href="/assets/lio-skills.css">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Lio Group","description":"A Ghana-founded technology company focused on artificial intelligence, software engineering and meaningful digital innovation.","foundingDate":"2024","founder":{"@type":"Person","name":"Kingsford Osei"},"foundingLocation":{"@type":"Country","name":"Ghana"},"slogan":"Intelligence crafted with care."}</script>
@@ -37,11 +38,13 @@
     <a class="wordmark" href="/" aria-label="Lio Group, home">Lio Group<span class="wordmark-period">.</span></a>
     <nav class="nav-desktop" aria-label="Primary">
       <ul role="list">
-        <li><a href="/about/">Company</a></li>
-        <li><a href="/capabilities/">Capabilities</a></li>
+        <li><a href="/" aria-current="page">Home</a></li>
+        <li><a href="/about/">About</a></li>
+        <li><a href="#products">Products</a></li>
         <li><a href="/innovation/">Innovation</a></li>
+        <li><a href="/partnerships/">Partnerships</a></li>
         <li><a href="/news/">News</a></li>
-        <li><a href="/contact/" class="nav-action">Let's talk <span aria-hidden="true">↗</span></a></li>
+        <li><a href="/contact/" class="nav-action">Contact <span aria-hidden="true">↗</span></a></li>
       </ul>
     </nav>
     <details class="nav-mobile">
@@ -51,11 +54,13 @@
       </summary>
       <nav class="menu-panel" aria-label="Primary mobile">
         <ul role="list">
-          <li><a href="/about/">Company</a></li>
-          <li><a href="/capabilities/">Capabilities</a></li>
+          <li><a href="/">Home</a></li>
+          <li><a href="/about/">About</a></li>
+          <li><a href="#products">Products</a></li>
           <li><a href="/innovation/">Innovation</a></li>
+          <li><a href="/partnerships/">Partnerships</a></li>
           <li><a href="/news/">News</a></li>
-          <li><a href="/contact/" class="nav-action">Let's talk ↗</a></li>
+          <li><a href="/contact/" class="nav-action">Contact ↗</a></li>
         </ul>
       </nav>
     </details>
@@ -63,35 +68,24 @@
 </header>
 
 <main id="main" tabindex="-1">
-  <section class="lio-hero" aria-labelledby="hero-title">
+  <section class="lio-hero lio-hero-sunset" id="top" aria-labelledby="hero-title">
+    <div class="lio-hero-backdrop" aria-hidden="true"><img src="/media/lio-sunset.webp" alt="" fetchpriority="high" decoding="async" width="820" height="531"></div>
     <div class="lio-hero-grid" aria-hidden="true"></div>
     <div class="container lio-hero-inner">
       <div class="lio-hero-meta"><span>AI Software</span><span class="lio-meta-line"></span><span>Est. Ghana · 2024</span></div>
       <div class="lio-hero-main">
         <div class="lio-hero-copy">
-          <p class="lio-eyebrow">A technology company</p>
-          <h1 id="hero-title">Intelligence<br><span>crafted</span><br>with care<span class="lio-period">.</span></h1>
-          <p class="lio-hero-description">We build with purpose, think beyond the obvious and turn complex ideas into useful technology.</p>
+          <p class="lio-eyebrow">Limitless Intelligence &amp; Opportunities.</p>
+          <h1 id="hero-title">Intelligence<br>crafted with care<span class="lio-period">.</span></h1>
+          <p class="lio-hero-description">Lio Group builds intelligent software, tools and platforms for a smarter, more connected world.</p>
           <div class="lio-hero-actions">
-            <a class="lio-button lio-button-light" href="/about/">Discover Lio Group <span aria-hidden="true">↗</span></a>
-            <a class="lio-text-action" href="/capabilities/">Explore what we do <span aria-hidden="true">↓</span></a>
+            <a class="lio-button lio-button-light" href="#products">Explore our products <span aria-hidden="true">↗</span></a>
+            <a class="lio-text-action" href="/about/">Learn more <span aria-hidden="true">↓</span></a>
           </div>
         </div>
-        <div class="lio-hero-art" aria-label="The Lio Open Joint mark">
-          <div class="lio-art-index">01 / THE OPEN JOINT</div>
-          <svg class="lio-joint" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-labelledby="joint-title joint-desc">
-            <title id="joint-title">The Open Joint</title>
-            <desc id="joint-desc">Two precise L-shaped planes face one another, leaving a deliberate opening between them.</desc>
-            <defs><linearGradient id="joint-orange" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff9a4d"/><stop offset="1" stop-color="#e65e21"/></linearGradient></defs>
-            <path class="joint-guide" d="M0 150H600M0 450H600M150 0V600M450 0V600"/>
-            <path class="joint-dark-plane" d="M60 60H390V180H180V390H60Z"/>
-            <path class="joint-orange-plane" d="M540 540H210V420H420V210H540Z" fill="url(#joint-orange)"/>
-            <path class="joint-seam" d="M180 180H390V390H420" />
-          </svg>
-          <p class="lio-art-caption">Two planes. One opening.<br>A space for what comes next.</p>
-        </div>
       </div>
-      <div class="lio-hero-bottom"><span>Ghanaian roots. Global ambition.</span><span>Scroll to explore <span aria-hidden="true">↓</span></span></div>
+      <div class="lio-photo-wordmark" aria-hidden="true">Lio</div>
+      <div class="lio-hero-bottom"><span>Ghanaian roots. Global ambition.</span><a href="#intro-title">Scroll to explore <span aria-hidden="true">↓</span></a></div>
     </div>
   </section>
 
@@ -115,9 +109,50 @@
     </div>
   </section>
 
+<section class="lio-products section tone-dark" id="products" aria-labelledby="products-title">
+    <div class="container">
+      <div class="lio-section-kicker lio-kicker-light"><span>02</span><span>THE PRODUCT PORTFOLIO</span></div>
+      <div class="lio-products-heading">
+        <h2 id="products-title">Ideas becoming useful technology.</h2>
+        <p>A growing portfolio of digital products and experiences shaped by the same belief: technology should make more possible.</p>
+      </div>
+      <div class="lio-product-grid">
+        <article class="lio-product-card lio-product-card-featured">
+          <span class="lio-product-index">01 / AI</span>
+          <div class="lio-product-symbol" aria-hidden="true">⌬</div>
+          <h3>LioHi</h3>
+          <p>An AI-powered assistant designed around user control, thoughtful conversations and authorized workflows.</p>
+          <span class="lio-product-type">AI assistant</span>
+        </article>
+        <article class="lio-product-card">
+          <span class="lio-product-index">02 / COMMERCE</span>
+          <div class="lio-product-symbol" aria-hidden="true">◫</div>
+          <h3>Lio Foundry</h3>
+          <p>A store-building platform exploring how creators can shape and launch distinctive digital storefronts.</p>
+          <span class="lio-product-type">Store creation</span>
+        </article>
+        <article class="lio-product-card">
+          <span class="lio-product-index">03 / CAREERS</span>
+          <div class="lio-product-symbol" aria-hidden="true">▤</div>
+          <h3>Lio CV Craft</h3>
+          <p>A CV creation experience focused on helping people present their skills and experience clearly.</p>
+          <span class="lio-product-type">Career tools</span>
+        </article>
+        <article class="lio-product-card">
+          <span class="lio-product-index">04 / DIGITAL COMMERCE</span>
+          <div class="lio-product-symbol" aria-hidden="true">◇</div>
+          <h3>Depth Store</h3>
+          <p>A commerce experience exploring more immersive ways to discover products and shop online.</p>
+          <span class="lio-product-type">Commerce experience</span>
+        </article>
+      </div>
+      <div class="lio-products-foot"><span>Independent products. One shared standard.</span><a href="/contact/">Discuss a product with us <span aria-hidden="true">↗</span></a></div>
+    </div>
+  </section>
+
   <section class="lio-film-section section tone-dark" aria-labelledby="film-title">
     <div class="container">
-      <div class="lio-section-kicker lio-kicker-light"><span>02</span><span>THE IDEA IN MOTION</span></div>
+      <div class="lio-section-kicker lio-kicker-light"><span>03</span><span>THE IDEA IN MOTION</span></div>
       <div class="lio-film-heading">
         <h2 id="film-title">Limitless by nature.<br><span>Intentional by design.</span></h2>
         <p>A short introduction to the thinking behind Lio Group.</p>
@@ -137,7 +172,7 @@
 
   <section class="lio-meaning section tone-hot" aria-labelledby="meaning-title">
     <div class="container">
-      <div class="lio-section-kicker"><span>03</span><span>WHAT LIO MEANS</span></div>
+      <div class="lio-section-kicker"><span>04</span><span>WHAT LIO MEANS</span></div>
       <h2 id="meaning-title">Limitless Intelligence <span>&amp;</span> Opportunities.</h2>
       <div class="lio-meaning-grid" data-reveal>
         <article><span class="lio-meaning-letter">L</span><h3>Limitless</h3><p>Seeing possibility where others see a boundary. Staying curious about what can be made better.</p></article>
@@ -149,7 +184,7 @@
 
   <section class="lio-capabilities section tone-light" aria-labelledby="capabilities-title">
     <div class="container">
-      <div class="lio-section-kicker"><span>04</span><span>OUR ENGINEERING FOCUS</span></div>
+      <div class="lio-section-kicker"><span>05</span><span>OUR ENGINEERING FOCUS</span></div>
       <div class="lio-capabilities-heading">
         <h2 id="capabilities-title">A connected set of disciplines.</h2>
         <p>Six areas shape the work we explore. They represent our engineering focus, not a claim that every discipline is offered as a finished service today.</p>
@@ -168,7 +203,7 @@
 
   <section class="lio-principles section tone-dark" aria-labelledby="principles-title">
     <div class="container">
-      <div class="lio-section-kicker lio-kicker-light"><span>05</span><span>HOW WE THINK</span></div>
+      <div class="lio-section-kicker lio-kicker-light"><span>06</span><span>HOW WE THINK</span></div>
       <div class="lio-principles-layout">
         <div>
           <p class="lio-eyebrow">The standard behind the work</p>
@@ -190,7 +225,7 @@
 
   <section class="lio-approach section tone-light" aria-labelledby="approach-title">
     <div class="container">
-      <div class="lio-section-kicker"><span>06</span><span>THE APPROACH</span></div>
+      <div class="lio-section-kicker"><span>07</span><span>THE APPROACH</span></div>
       <div class="lio-approach-heading">
         <h2 id="approach-title">Before building, ask what is worth building.</h2>
         <p>Our intended approach is deliberate: understand the need, test assumptions and make decisions with evidence.</p>
@@ -207,9 +242,20 @@
     </div>
   </section>
 
+<section class="lio-partnerships-band section tone-light" aria-labelledby="partnerships-band-title">
+    <div class="container">
+      <div class="lio-section-kicker"><span>08</span><span>PARTNERSHIPS</span></div>
+      <div class="lio-partnerships-layout">
+        <div><p class="lio-eyebrow">Better work happens together</p><h2 id="partnerships-band-title">Open to meaningful collaboration.</h2></div>
+        <div><p>We are interested in thoughtful partnerships with people and organisations who share a commitment to useful technology, responsible innovation and long-term progress.</p><a class="lio-inline-link" href="/partnerships/">Explore partnerships <span aria-hidden="true">↗</span></a></div>
+      </div>
+      <div class="lio-partnerships-note"><span>Ghana · 2024</span><span>Limitless Intelligence &amp; Opportunities.</span><span>Global vision</span></div>
+    </div>
+  </section>
+
   <section class="lio-contact-band section tone-dark" aria-labelledby="contact-title">
     <div class="container">
-      <div class="lio-section-kicker lio-kicker-light"><span>07</span><span>START A CONVERSATION</span></div>
+      <div class="lio-section-kicker lio-kicker-light"><span>09</span><span>START A CONVERSATION</span></div>
       <div class="lio-contact-layout">
         <div><p class="lio-eyebrow">The next step begins here</p><h2 id="contact-title">Have a meaningful idea?</h2><p>We welcome thoughtful conversations with businesses, organisations, technology partners and collaborators.</p></div>
         <a class="lio-contact-link" href="/contact/"><span>Talk to Lio Group</span><span aria-hidden="true">↗</span></a>
