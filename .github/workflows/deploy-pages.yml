@@ -50,8 +50,8 @@ jobs:
               else:
                   shutil.copy2(item, target)
 
-          html_attrs = re.compile(r'((?:href|src|poster|action)\\s*=\\s*["\'])/(?!/)([^"\']*)', re.I)
-          css_urls = re.compile(r'url\\((\\s*["\']?)/(?!/)([^)"\']*)', re.I)
+          html_attrs = re.compile(r'((?:href|src|poster|action)\s*=\s*["\'])/(?!/)([^"\']*)', re.I)
+          css_urls = re.compile(r'url\((\s*["\']?)/(?!/)([^)"\']*)', re.I)
           for file in output.rglob("*"):
               if not file.is_file() or file.suffix.lower() not in {".html", ".css", ".js", ".webmanifest"}:
                   continue
