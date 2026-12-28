@@ -253,7 +253,7 @@ body{font-feature-settings:"ss01" on,"cv11" on}
 .lio-hero-sunset .lio-hero-copy{max-width:min(58rem,75vw)}
 .lio-hero-sunset .lio-eyebrow{display:inline-flex;align-items:center;gap:.55rem;margin-bottom:1.5rem;padding:.45rem .85rem;border:1px solid rgba(255,255,255,.24);border-radius:999px;background:rgba(16,17,24,.32);backdrop-filter:blur(12px);color:#fff;font-size:.72rem;letter-spacing:.02em;text-transform:none}
 .lio-hero-sunset .lio-eyebrow:before{content:"";width:.4rem;height:.4rem;border-radius:50%;background:#ffbd88}
-.lio-hero-sunset h1{max-width:10ch;font-size:clamp(4.2rem,9vw,8.6rem);line-height:.91;letter-spacing:-.085em;font-weight:560;color:#fff;text-shadow:0 2px 28px rgba(0,0,0,.18)}
+.lio-hero-sunset h1{max-width:15ch;font-size:clamp(4.2rem,9vw,8.6rem);line-height:.91;letter-spacing:-.085em;font-weight:560;color:#fff;text-shadow:0 2px 28px rgba(0,0,0,.18)}
 .lio-hero-sunset h1 .lio-period{color:#fff}
 .lio-hero-sunset .lio-hero-description{max-width:34rem;margin-top:1.65rem;color:rgba(255,255,255,.9);font-size:clamp(1.05rem,1.45vw,1.25rem);line-height:1.55}
 .lio-hero-sunset .lio-hero-actions{margin-top:1.8rem;gap:1rem}
